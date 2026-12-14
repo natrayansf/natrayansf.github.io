@@ -27713,7 +27713,7 @@ o=b.y
 o===$&&A.a()
 o=o.ax
 n=o.rx
-l=A.P(A.b([l,A.j(m,A.i("Copyright \xa9 2001 - 2025 Syncfusion\xae Inc.",m,m,m,m,m,A.r(m,m,n==null?o.k3:n,m,m,m,m,m,m,m,m,12,m,m,m,m,m,!0,m,0.23,m,m,m,m,m,m),m,m,m,m),B.e,m,m,m,m,m,m,m,B.fA,m,m,m)],p),B.I,m,B.a0,B.h,0,m,B.m)
+l=A.P(A.b([l,A.j(m,A.i("Copyright \xa9 2001 - 2026 Syncfusion\xae Inc.",m,m,m,m,m,A.r(m,m,n==null?o.k3:n,m,m,m,m,m,m,m,m,12,m,m,m,m,m,!0,m,0.23,m,m,m,m,m,m),m,m,m,m),B.e,m,m,m,m,m,m,m,B.fA,m,m,m)],p),B.I,m,B.a0,B.h,0,m,B.m)
 o=b.y.ax.a===B.a7?"images/syncfusion_dark.png":"images/syncfusion.png"
 return A.j(m,A.D(A.b([l,A.dA(!1,m,!0,A.ct(o,m,m,B.iS,25,B.aC,b.x2?80:120),m,!0,m,m,m,m,m,m,m,m,m,m,m,new A.e50(),m,m,m,m,m,m,m,m)],p),B.j,m,B.B,B.h,0,m,m),B.e,m,m,new A.aD(r,m,new A.eZ(new A.aC(s,0.8,B.H,-1),B.G,B.G,B.G),m,m,m,B.N),m,60,m,m,q,m,m,m)},
 emV(a,b,c){var s={}
